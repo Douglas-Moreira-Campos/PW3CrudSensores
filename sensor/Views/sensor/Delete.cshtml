@@ -1,0 +1,48 @@
+﻿@model sensor.Models.sensores
+
+@{
+    ViewBag.Title = "Delete";
+}
+
+<h2>Delete</h2>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>sensores</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.tipo_sensor)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.tipo_sensor)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.comodo)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.comodo)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.status_sensor)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.status_sensor)
+        </dd>
+
+    </dl>
+
+    @using (Html.BeginForm()) {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            @Html.ActionLink("Back to List", "Index")
+        </div>
+    }
+</div>

@@ -1,0 +1,45 @@
+﻿@model IEnumerable<sensor.Models.sensores>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.tipo_sensor)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.comodo)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.status_sensor)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.tipo_sensor)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.comodo)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.status_sensor)
+        </td>
+        <td>
+            @Html.ActionLink("📝", "Edit", new { id=item.id_sensor }) |
+            @Html.ActionLink("🔎", "Details", new { id=item.id_sensor }) |
+            @Html.ActionLink("🗑️", "Delete", new { id=item.id_sensor })
+        </td>
+    </tr>
+}
+
+</table>

@@ -1,0 +1,42 @@
+﻿@model sensor.Models.sensores
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>sensores</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.tipo_sensor)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.tipo_sensor)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.comodo)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.comodo)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.status_sensor)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.status_sensor)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.id_sensor }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
